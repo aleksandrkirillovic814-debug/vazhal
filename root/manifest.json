@@ -1,0 +1,18 @@
+{
+  "name": "МК Аналитика — Рынок металлоконструкций",
+  "short_name": "МК Аналитика",
+  "description": "Аналитика рынка металлоконструкций и металлообработки 2025-2030",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1b2a",
+  "theme_color": "#0d1b2a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%230d1b2a' width='512' height='512' rx='100'/><text y='340' x='256' text-anchor='middle' font-size='256'>📊</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
